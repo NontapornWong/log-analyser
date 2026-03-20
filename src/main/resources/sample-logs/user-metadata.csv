@@ -1,0 +1,8 @@
+user_id,name,plan,region
+user_001,Alice Chen,premium,us-west
+user_002,Bob Smith,free,us-east
+user_003,Carol Davis,enterprise,eu-west
+user_005,Eve Martinez,premium,us-west
+user_007,Grace Lee,free,ap-south
+user_008,Henry Park,free,us-east
+user_010,Ivan Brown,free,us-east

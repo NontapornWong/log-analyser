@@ -1,0 +1,26 @@
+# sbt build output
+target/
+project/target/
+project/project/
+
+# Metals LSP server (VS Code / IntelliJ Scala plugin)
+.metals/
+.bloop/
+.bsp/
+.claude/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Compiled class files
+*.class
+*.jar
+
+# macOS
+.DS_Store
+
+# Generated pipeline output — re-created on every run
+data/output/
+logs.txt

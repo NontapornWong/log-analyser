@@ -1,0 +1,196 @@
+{
+    "timestamp": "2024-01-15T08:23:11Z",
+    "request": {
+        "method": "GET",
+        "endpoint": "/api/v1/users",
+        "headers": {
+            "content_type": "application/json",
+            "user_agent": "Mozilla/5.0"
+        }
+    },
+    "response": {
+        "status_code": 200,
+        "response_time_ms": 45
+    },
+    "client": {
+        "ip": "192.168.1.10",
+        "user_id": "user_001"
+    }
+}
+{
+    "timestamp": "2024-01-15T08:24:01Z",
+    "request": {
+        "method": "POST",
+        "endpoint": "/api/v1/orders",
+        "headers": {
+            "content_type": "application/json",
+            "user_agent": "PostmanRuntime/7.32"
+        }
+    },
+    "response": {
+        "status_code": 201,
+        "response_time_ms": 156
+    },
+    "client": {
+        "ip": "10.0.0.5",
+        "user_id": "user_002"
+    }
+}
+{
+    "timestamp": "2024-01-15T08:24:05Z",
+    "request": {
+        "method": "POST",
+        "endpoint": "/api/v1/orders",
+        "headers": {
+            "content_type": "application/json",
+            "user_agent": "PostmanRuntime/7.32"
+        }
+    },
+    "response": {
+        "status_code": 400,
+        "response_time_ms": 12,
+        "error": "missing required field: product_id"
+    },
+    "client": {
+        "ip": "10.0.0.5",
+        "user_id": "user_002"
+    }
+}
+{
+    "timestamp": "2024-01-15T08:26:00Z",
+    "request": {
+        "method": "POST",
+        "endpoint": "/api/v1/checkout",
+        "headers": {
+            "content_type": "application/json",
+            "user_agent": "Mozilla/5.0"
+        }
+    },
+    "response": {
+        "status_code": 500,
+        "response_time_ms": 1200,
+        "error": "database connection timeout"
+    },
+    "client": {
+        "ip": "10.0.0.5",
+        "user_id": "user_002"
+    }
+}
+{
+    "timestamp": "2024-01-15T08:27:00Z",
+    "request": {
+        "method": "GET",
+        "endpoint": "/api/v1/users/999",
+        "headers": {
+            "content_type": "application/json",
+            "user_agent": "curl/7.88"
+        }
+    },
+    "response": {
+        "status_code": 404,
+        "response_time_ms": 15,
+        "error": "user not found"
+    },
+    "client": {
+        "ip": "192.168.1.50",
+        "user_id": "user_010"
+    }
+}
+{
+    "timestamp": "2024-01-15T08:28:00Z",
+    "request": {
+        "method": "GET",
+        "endpoint": "/api/v1/admin/dashboard",
+        "headers": {
+            "content_type": "application/json",
+            "user_agent": "Mozilla/5.0"
+        }
+    },
+    "response": {
+        "status_code": 401,
+        "response_time_ms": 8,
+        "error": "unauthorized"
+    },
+    "client": {
+        "ip": "192.168.1.99"
+    }
+}
+{
+    "timestamp": "2024-01-15T08:29:00Z",
+    "request": {
+        "method": "GET",
+        "endpoint": "/api/v1/products",
+        "headers": {
+            "content_type": "application/json",
+            "user_agent": "Mozilla/5.0"
+        }
+    },
+    "response": {
+        "status_code": 503,
+        "response_time_ms": 0,
+        "error": "service unavailable"
+    },
+    "client": {
+        "ip": "172.16.0.8",
+        "user_id": "user_007"
+    }
+}
+{
+    "timestamp": "2024-01-15T08:31:00Z",
+    "request": {
+        "method": "GET",
+        "endpoint": "/api/v1/products",
+        "headers": {
+            "content_type": "application/json",
+            "user_agent": "python-requests/2.28"
+        }
+    },
+    "response": {
+        "status_code": 429,
+        "response_time_ms": 3,
+        "error": "rate limit exceeded"
+    },
+    "client": {
+        "ip": "10.0.0.20",
+        "user_id": "user_008"
+    }
+}
+{
+    "timestamp": "2024-01-15T08:33:00Z",
+    "request": {
+        "method": "POST",
+        "endpoint": "/api/v1/checkout",
+        "headers": {
+            "content_type": "application/json",
+            "user_agent": "Mozilla/5.0"
+        }
+    },
+    "response": {
+        "status_code": 500,
+        "response_time_ms": 2500,
+        "error": "payment gateway timeout"
+    },
+    "client": {
+        "ip": "172.16.0.3",
+        "user_id": "user_003"
+    }
+}
+{
+    "timestamp": "2024-01-15T08:34:00Z",
+    "request": {
+        "method": "POST",
+        "endpoint": "/api/v1/orders",
+        "headers": {
+            "content_type": "application/json",
+            "user_agent": "Mozilla/5.0"
+        }
+    },
+    "response": {
+        "status_code": 200,
+        "response_time_ms": 134
+    },
+    "client": {
+        "ip": "192.168.1.10",
+        "user_id": "user_001"
+    }
+}
